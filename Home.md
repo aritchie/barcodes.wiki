@@ -5,5 +5,7 @@ A little help for who try change the text
 	bconfigread.CancelText = "Cancelar";
 	bconfigread.FlashlightText = "Flash";
 	var cancellationToken = System.Threading.CancellationToken.None;
+``
+``
 	var result = await BarCodes.Instance.Read (bconfigread, cancellationToken);
 ``
